@@ -1,14 +1,8 @@
 <h1 data-importer="text" align="left">Hello World! I'm Prasetyo 👋</h1>
 
-I'm an **Informatics Engineering** student. I enjoy turning everyday problems into small, practical software tools.
+I am an Informatics Engineering student at Universitas Muhammadiyah Ponorogo. I mainly write code in Python and C++, and I am learning to build web applications.
 
-- 🏫 Studying **Informatics Engineering**
-- 💻 Passionate about **Web Development** & **Software Development**
-- 🛠️ Currently working with **Python**, **C++**, and **Front-End Web Tech**
-- 🌱 Learning: **Object-Oriented Programming**, **Data Structures**, and **Linux**
-- 🔌 Exploring: **IoT & embedded projects**
-- 🎯 Goal: Digitalizing business operations and building efficient software tools
-
+In the long term, I aim to develop software that helps small businesses move their daily operations online.
 ###
 
 <h1 data-importer="text" align="left">Tech Stack</h1>
