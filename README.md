@@ -1,6 +1,6 @@
 <h1 data-importer="text" align="left">Hello World! I'm Prasetyo 👋</h1>
 
-I am an Informatics Engineering student at Universitas Muhammadiyah Ponorogo. I mainly write code in Python and C++, and I enjoy working on problems that involve algorithms, data structures, and understanding how things work under the hood. Right now, I am learning to build web applications, turning what I study in class into projects I can actually use and share.
+I am an Informatics Engineering student. I mainly write code in Python and C++, and I enjoy working on problems that involve algorithms, data structures, and understanding how things work under the hood. Right now, I am learning to build web applications, turning what I study in class into projects I can actually use and share.
 
 In the long term, I aim to develop software that helps small businesses move their daily operations online. Many small business owners still rely on manual records and paper notes, so I want to build simple, affordable, and reliable tools that save them time and make their work easier to manage. I am also open to collaborating, learning from other developers, and growing step by step through real projects.
 ###
