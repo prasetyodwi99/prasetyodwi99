@@ -17,8 +17,6 @@ In the long term, I aim to develop software that helps small businesses move the
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 </div>
 
-<h1 data-importer="text" align="left">Play Games</h1>
-
 ###
 
 <picture data-importer="pacman">
