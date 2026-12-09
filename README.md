@@ -1,26 +1,13 @@
-![Prasetyo](/img/github-header-banner.png)
+<h1 data-importer="text" align="left">Hello World! I'm Prasetyo 👋</h1>
 
-<h1 data-importer="text" align="left">About me</h1>
-
-###
+I'm an **Informatics Engineering** student. I enjoy turning everyday problems into small, practical software tools.
 
 - 🏫 Studying **Informatics Engineering**
 - 💻 Passionate about **Web Development** & **Software Development**
 - 🛠️ Currently working with **Python**, **C++**, and **Front-End Web Tech**
+- 🌱 Learning: **Object-Oriented Programming**, **Data Structures**, and **Linux**
+- 🔌 Exploring: **IoT & embedded projects**
 - 🎯 Goal: Digitalizing business operations and building efficient software tools
-
-###
-
-<h1 data-importer="text" align="left">Socials</h1>
-
-###
-
-<div data-importer="socials" align="left">
-  <a href="https://www.instagram.com/prasetyoo.99" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"/></a>
-  <a href="https://discord.com/users/estilo331" target="_blank">
-   <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord logo"/></a>
-</div>
 
 ###
 
@@ -29,21 +16,11 @@
 ###
 
 <div data-importer="techs" align="center">
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-</div>
-
-# GitHub Stats
-<div align="center">
-  <p><img src="https://streak-stats.demolab.com/?user=prasetyodwi99&theme=gruvbox&hide_border=false" /></p>
-  <p><img alt="github stats" src="https://github-readme-stats.shion.dev/api/top-langs/?username=prasetyodwi99&theme=gruvbox"></p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 </div>
 
 <h1 data-importer="text" align="left">Play Games</h1>
